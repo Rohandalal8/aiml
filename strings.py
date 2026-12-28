@@ -1,4 +1,4 @@
-
+# strings are immutable
 # slicing
 word = "python"
 
