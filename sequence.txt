@@ -9,3 +9,5 @@ sets
 oops
 encapsulation_oops
 inheritance_oops
+abstraction_oops
+polymorphism_oops
