@@ -1,0 +1,11 @@
+code
+conditional_statements
+functions
+strings
+lists
+tuples
+dictionary
+sets 
+oops
+encapsulation_oops
+inheritance_oops
